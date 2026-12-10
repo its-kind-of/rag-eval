@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vector database
+chroma_store/
+
+# Evaluation cache
+.deepeval/
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
